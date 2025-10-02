@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const InfoCard1 = ({ image, label, title, description, buttonText = "Explore More" }) => {
   return (
@@ -22,9 +23,11 @@ const InfoCard1 = ({ image, label, title, description, buttonText = "Explore Mor
         <p className="text-gray-500 text-sm mb-3">{description}</p>
 
         {/* Button */}
-        <button className="border border-[#0B1C39] text-[#0B1C39] font-semibold text-sm px-4 py-2 rounded hover:bg-[#0B1C39] hover:text-white transition flex items-center gap-1">
+        <Link to="/blog">
+        <button className="border border-[#0B1C39] cursor-pointer text-[#0B1C39] font-semibold text-sm px-4 py-2 rounded hover:bg-[#0B1C39] hover:text-white transition flex items-center gap-1">
           {buttonText} <span>→</span>
         </button>
+        </Link>
       </div>
     </div>
 

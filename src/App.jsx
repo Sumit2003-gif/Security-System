@@ -8,7 +8,7 @@ import Footer from './Componet/Footer'
 import AboutTeam from './Pages/AboutTeam'
 import Services from './Pages/Service'
 import ServicePage from './Pages/ServicePage'
-import OurBlog from './Pages/OurBlog'
+import OurBlog from './Componet/OurBlog'
 import BlogStandard from './Pages/BlogStandard'
 import BlogDetail from './Componet/BlogDetail'
 import ProtectedHome from './Pages/ProtectedHome'
@@ -27,14 +27,12 @@ function App() {
         <Route path="/contacts" element={<Contact/>} />
         <Route path="/services" element={<Services />} />
 <Route path="/service/:id" element={<ServicePage />} />
-        <Route path="/blog" element={<OurBlog />} />
-        <Route path="/blog-standard" element={<BlogStandard />} />
         <Route path='/package' element={<ProtectedHome/>}/>
 
         {/* 👇 Dynamic blog detail route */}
+        <Route path="/blog" element={<OurBlog />} />
+        <Route path="/blog-standard" element={<BlogStandard />} />
         <Route path="/blog/:id" element={<BlogDetail />} />
-
-        <Route path="/shop" element={<h1>Shop Page</h1>} />
       </Routes>
       <Footer />
     </>

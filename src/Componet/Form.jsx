@@ -77,7 +77,7 @@ const Form = () => {
             name="homeOrBusiness"
             value={formData.homeOrBusiness}
             onChange={handleChange}
-            className="border border-gray-300 rounded p-2 mt-1"
+            className="border cursor-pointer border-gray-300 rounded p-2 mt-1"
           >
             <option>For Home</option>
             <option>For Business</option>
@@ -90,7 +90,7 @@ const Form = () => {
             name="industry"
             value={formData.industry}
             onChange={handleChange}
-            className="border border-gray-300 rounded p-2 mt-1"
+            className="border cursor-pointer border-gray-300 rounded p-2 mt-1"
           >
             <option>Commercial Buildings</option>
             <option>Industrial</option>
@@ -104,7 +104,7 @@ const Form = () => {
             name="systemSize"
             value={formData.systemSize}
             onChange={handleChange}
-            className="border border-gray-300 rounded p-2 mt-1"
+            className="border border-gray-300 cursor-pointer rounded p-2 mt-1"
           >
             <option>Small (1-5 locations)</option>
             <option>Medium (6-20 locations)</option>
@@ -118,7 +118,7 @@ const Form = () => {
             name="ownOrRent"
             value={formData.ownOrRent}
             onChange={handleChange}
-            className="border border-gray-300 rounded p-2 mt-1"
+            className="border cursor-pointer border-gray-300 rounded p-2 mt-1"
           >
             <option>I'm representing occupant</option>
             <option>I'm representing owner</option>
@@ -185,7 +185,7 @@ const Form = () => {
 
       <button
         type="submit"
-        className="bg-[#0B1C39] text-white font-bold px-6 py-3 rounded hover:bg-blue-900 transition"
+        className="bg-[#0B1C39] cursor-pointer text-white font-bold px-6 py-3 rounded hover:bg-blue-900 transition"
       >
         Submit Request →
       </button>

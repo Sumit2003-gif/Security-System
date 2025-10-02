@@ -1,8 +1,8 @@
 import React from "react";
-import About from "../Componet/Aboy1";
 import ServiceOverview from "../Componet/Part2";
 import servicesData from "../Componet/ServiceData";
 import { useParams } from "react-router-dom";
+import AboutHero1 from "../Componet/Aboy1";
 
 const ServicePage = () => {
   const { id } = useParams(); // URL ka id
@@ -13,9 +13,9 @@ const ServicePage = () => {
   }
 
   return (
-    <div>
+    <div className="overflow-hidden">
       {/* 👇 Ab data service object se aayega */}
-      <About {...service.aboutData} />
+      <AboutHero1 {...service.aboutData} />
       <ServiceOverview {...service.serviceData} />
     </div>
   );

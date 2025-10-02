@@ -7,7 +7,7 @@ import Hero5 from '../Componet/Hero5'
 import Hero6 from '../Componet/Hero6'
 const Home = () => {
   return (
-    <div>
+    <div className='overflow-hidden'>
       <Hero/>
       <Hero2/>
       <Hero3/>

@@ -82,7 +82,7 @@ const features = [
 
 const Services = () => {
   return (
-    <>
+    <div className='overflow-hidden'>
       {/* Hero Section */}
       <section className="relative w-full min-h-screen flex items-center justify-center">
         <div
@@ -186,7 +186,7 @@ const Services = () => {
 
       {/* Testimonials Section */}
       <TestimonialSection/>
-    </>
+    </div>
   );
 };
 

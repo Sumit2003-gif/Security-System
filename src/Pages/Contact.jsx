@@ -1,32 +1,24 @@
 import React from "react";
 import { Phone, MapPin, Clock } from "lucide-react";
 import Hero6 from "../Componet/Hero6";
+import AboutHero1 from "../Componet/Aboy1";
 
 const Contact = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
-      <div
-        className="relative bg-cover bg-center py-28 px-6"
-        style={{
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80')",
-        }}
-      >
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-black/60"></div>
+      <AboutHero1
+       header="Contact Us"
+        url="https://demo.farost.net/wiseguard/wp-content/uploads/slider-5-small.webp"
 
-        {/* Content */}
-        <div className="relative text-center text-white max-w-3xl mx-auto">
-          <h1 className="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">
-            Contact <span className="text-lime-400">Us</span>
-          </h1>
-          <p className="text-lg md:text-xl text-gray-200 leading-relaxed">
-            Let’s connect! Whether you have a question about our services, need
-            assistance, or just want to talk security — we’re here for you.
-          </p>
-        </div>
-      </div>
+        text="Not only will this reduce the probability of crime happening on your property, it will reduce or eliminate any liability that falls on you if you can show you have solid, well-designed commercial building security systems in place."
+        btntext="Protect My Home"
+        btnlink="/package"
+        btntext2="Watch Video"
+        main="Home"
+        texter="Contact Us"
+        videoId='https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1'
+      />
 
       {/* Map Section */}
       <div className="w-full px-4 md:px-12 mt-12 mb-16">
@@ -46,9 +38,9 @@ const Contact = () => {
       <Hero6/>
 
       {/* Contact Section */}
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 rounded-3xl overflow-hidden shadow-2xl bg-white">
+      <div className="max-w-6xl mx-auto my-10 grid grid-cols-1 md:grid-cols-2 rounded-3xl overflow-hidden shadow-2xl bg-white">
         {/* Left Info Section */}
-        <div className="bg-gradient-to-br from-lime-600 to-lime-500 text-white p-12 flex flex-col justify-between">
+        <div className="bg-[#A1BA2F] text-white p-12 flex flex-col justify-between">
           <div>
             <h2 className="text-3xl font-bold mb-6 leading-snug">
               Tailored Solutions For Your Security Priorities
@@ -86,7 +78,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <button className="mt-10 bg-white text-lime-600 font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-transform duration-300">
+          <button className="mt-10 bg-white cursor-pointer text-[#A1BA2F] font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-transform duration-300">
             Get Started Now →
           </button>
         </div>
@@ -120,7 +112,7 @@ const Contact = () => {
                 placeholder="Phone"
                 className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-lime-500 transition"
               />
-              <select className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-lime-500 transition">
+              <select className="w-full border cursor-pointer border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-lime-500 transition">
                 <option>Select Your Services</option>
                 <option>Web Development</option>
                 <option>UI/UX Design</option>
@@ -136,7 +128,7 @@ const Contact = () => {
 
             <button
               type="submit"
-              className="w-full bg-lime-600 hover:bg-lime-700 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-xl transition-transform hover:scale-[1.02] duration-300"
+              className="w-full bg-[#A1BA2F] hover:bg-[#A1BA4F] cursor-pointer text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-xl transition-transform hover:scale-[1.02] duration-300"
             >
               Submit Request →
             </button>

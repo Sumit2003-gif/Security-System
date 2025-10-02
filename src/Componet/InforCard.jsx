@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { FaCheck, FaArrowRight } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const InfoCard = ({
   icon,
@@ -74,9 +75,12 @@ const InfoCard = ({
         {/* Button Overlay */}
         {hovered && (
           <div className="absolute inset-0 bg-black/40 flex items-center justify-center transition-opacity duration-300">
-            <button className="bg-[#AECA2E] w-[80%] text-center text-white font-bold flex items-center gap-2 px-6 py-3 rounded-md hover:bg-lime-600 transition">
+            <Link to="/services">
+            <button className="bg-[#AECA2E] w-full cursor-pointer text-center text-white font-bold flex items-center gap-2 px-6 py-3 rounded-md hover:bg-lime-600 transition">
               {buttonText} <FaArrowRight />
+              
             </button>
+            </Link>
           </div>
         )}
       </div>
